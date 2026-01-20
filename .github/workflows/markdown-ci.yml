@@ -1,0 +1,35 @@
+name: Markdown CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.md"
+      - ".pre-commit-config.yaml"
+      - ".markdownlint.yaml"
+      - ".typos.toml"
+      - ".secrets.baseline"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**.md"
+      - ".pre-commit-config.yaml"
+      - ".markdownlint.yaml"
+      - ".typos.toml"
+      - ".secrets.baseline"
+  workflow_dispatch:
+
+jobs:
+  pre-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Run pre-commit
+        uses: pre-commit/action@v3.0.1

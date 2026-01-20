@@ -1,0 +1,48 @@
+default_stages: [pre-commit]
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-yaml
+        args:
+          - --allow-multiple-documents
+      - id: check-json
+        types: [file]
+        files: \.(json|releaserc)$
+      - id: end-of-file-fixer
+        exclude: .svg
+      - id: trailing-whitespace
+      - id: check-merge-conflict
+      - id: detect-private-key
+      - id: mixed-line-ending
+        args: ["--fix=lf"]
+        description: Forces to replace line ending by the UNIX 'lf' character.
+
+  - repo: https://github.com/DavidAnson/markdownlint-cli2
+    rev: v0.20.0
+    hooks:
+      - id: markdownlint-cli2
+        name: Lint Markdown files
+
+  - repo: https://github.com/crate-ci/typos
+    rev: v1.28.3
+    hooks:
+      - id: typos
+        name: typos (warning only)
+        description: "Checks for typos in repo and displays suggestions as warnings but won't block commits. Fix typos manually or add exceptions to .typos.toml file"
+        files: ^.*\.(md|json|yaml|yml)$
+        entry: bash -c 'typos --format=brief --config=.typos.toml "$@" | sed "s/\`//g" || true'
+        verbose: true
+
+  # NB: Always run this hook last
+  - repo: https://github.com/ibm/detect-secrets
+    rev: 0.13.1+ibm.64.dss
+    hooks:
+      - id: detect-secrets
+        args:
+          [
+            "--baseline",
+            ".secrets.baseline",
+            "--fail-on-unaudited",
+            "--use-all-plugins",
+          ]

@@ -1,0 +1,46 @@
+# Markdownlint-cli2 configuration for terraform-ibm-modules-skills
+# See https://github.com/DavidAnson/markdownlint-cli2/blob/main/README.md for details
+# See https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md for rule details
+
+# markdownlint configuration
+config:
+  # Default state for all rules
+  default: true
+
+  MD040:
+    enabled: false
+
+  # MD013/line-length - Line length
+  MD013:
+    enabled: false
+
+
+  # MD033/no-inline-html - Inline HTML
+  MD033:
+    # Allowed elements
+    allowed_elements:
+      - br
+      - details
+      - summary
+      - img
+      - div
+      - span
+      - sup
+      - sub
+
+  # MD041/first-line-heading - First line in file should be a top level heading
+  MD041: false
+
+  # MD046/code-block-style - Code block style
+  MD046:
+    # Block style
+    style: fenced
+
+  MD060:
+    enabled: false
+
+  MD024:
+    enabled: false
+
+  MD036:
+    enabled: false

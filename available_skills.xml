@@ -1,0 +1,13 @@
+<available_skills>
+<skill>
+<name>
+terraform-ibm-modules-solution-builder
+</name>
+<description>
+Workflows for generating terraform solution that are the composition of one or several Terraform IBM Modules (TIM). Use when working with IBM Cloud infrastructure as code, Terraform modules, infrastructure automation, or cloud resource provisioning. Provides workflows for module discovery, composition patterns, code generation, and validation. Essential for tasks involving IBM Cloud VPC, compute, networking, security, databases, observability, or any IBM Cloud service deployment. Triggers on keywords like &quot;terraform&quot;, &quot;IBM Cloud&quot;, &quot;infrastructure&quot;, &quot;IaC&quot;, &quot;modules&quot;, &quot;deploy&quot;, &quot;provision&quot;, or specific IBM Cloud services (VPC, VSI, OpenShift, etc.).
+</description>
+<location>
+/Users/vincent/git/terraform-ibm-modules-skills/terraform-ibm-modules-solution-builder/SKILL.md
+</location>
+</skill>
+</available_skills>
