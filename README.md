@@ -1,6 +1,6 @@
 # Terraform IBM Modules Skills
 
-[![Incubating](https://img.shields.io/badge/status-Incubating%20(Not%20yet%20consumable)-red)](https://terraform-ibm-modules.github.io/documentation/#/badge-status)
+[![Experimental](https://img.shields.io/badge/status-experimental-orange.svg)](#)
 
 This repository hosts a curated collection of skills and best practices for using
 [Terraform IBM Modules](https://github.com/terraform-ibm-modules) and building Infrastructure as Code (IaC) solutions for IBM Cloud.
