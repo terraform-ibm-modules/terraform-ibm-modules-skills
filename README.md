@@ -16,7 +16,7 @@ This skills repository is designed to complement existing Terraform best practic
 
 ## Status
 
-:warning: **This repository is currently in incubating status and is not yet ready for consumption.**
+:warning: **This repository is currently in experimental status.**
 Content is actively being developed and may change significantly.
 
 ## Contributing
